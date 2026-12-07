@@ -1,10 +1,10 @@
 {
-    "version": "1.0.12",
+    "version": "1.2.0",
     "description": "Fast image conversion and resizing CLI.",
     "homepage": "https://github.com/i-rocky/pixr",
     "license": "MIT",
-    "url": "https://github.com/i-rocky/pixr/releases/download/v1.0.12/pixr-windows-x86_64-v1.0.12.zip",
-    "hash": "c98f3b51501f77b2412cfca3f9d6d1a816ff0b92578532c9f24992900cef99cc",
+    "url": "https://github.com/i-rocky/pixr/releases/download/v1.2.0/pixr-windows-x86_64-v1.2.0.zip",
+    "hash": "786021a3c7384969f1ae2a70943b00dca068f7711108389ad657922c8da089f2",
     "bin": "pixr.exe",
     "checkver": "github",
     "autoupdate": {
